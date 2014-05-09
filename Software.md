@@ -1,0 +1,1 @@
+The [Arduino library](https://github.com/openbrainhacking/AD7173) for AD7173 still needs some improvements :)
