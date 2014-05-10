@@ -8,6 +8,8 @@ breakoutboard design with 24 pins
 * 3 pins -> power pin
 * 16 pins -> ADC channels
 
+***
+
 * pin 20 <--> 3.3V
 * pin 40 <--> 6 <--> 0.1uF
 * pin 8 & 39 & 41 <--> GND
