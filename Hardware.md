@@ -4,6 +4,7 @@ The AD7173 needs a similar small breakoutboard:
 
 **10.05.2014**
 breakoutboard design with 24 pins
+* 1 pin -> GPIO
 * 4 pins -> SPI
 * 3 pins -> power pin
 * 16 pins -> ADC channels
