@@ -20,4 +20,4 @@ breakoutboard design with 24 pins
 * pin 11 <--> POWER LED <--> 10k <--> 5V
 * pin 17 & 19 <--> pull up to 3.3V with 10k
 
-![breakout](https://lh4.googleusercontent.com/-SUr552O_pPg/U27cFOjlcEI/AAAAAAAAHRs/Ja2D1qswFgo/w609-h884-no/breakout.png)
+![breakout](https://lh3.googleusercontent.com/-nItnVT6gbA4/U3bNypgvuXI/AAAAAAAAHao/-q16fzSDRX8/w606-h884-no/breakout.png)
