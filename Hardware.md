@@ -11,7 +11,7 @@ breakoutboard design with 24 pins
 
 ***
 
-* pin 8 & 21 & 39 & 41 <--> GND
+* pin 8 **&** 21 **&** 39 **&** 41 <--> GND
 * pin 7 & 22 <--> 0.1uF x 2 <--> GND
 * pin 23 <--> 10k <--> GND (pull down)
 * pin 20 <--> 3.3V <--> 0.1uF <--> GND
