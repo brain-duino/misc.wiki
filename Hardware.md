@@ -21,4 +21,4 @@ breakoutboard design with 24 pins
 
 ***
 
-![breakout](https://lh5.googleusercontent.com/-2g9lA3yE-po/U3bTLa1K0UI/AAAAAAAAHbM/MjgDLxOzK34/w606-h884-no/breakout.png)
+![breakout](https://lh4.googleusercontent.com/-NihPE8mjAio/U3rgbXWBJeI/AAAAAAAAHf0/U97GI2UXunw/w606-h884-no/breakout.png)
