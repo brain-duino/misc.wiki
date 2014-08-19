@@ -22,3 +22,6 @@ breakoutboard design with 24 pins
 ***
 
 ![breakout](https://lh4.googleusercontent.com/-NihPE8mjAio/U3rgbXWBJeI/AAAAAAAAHf0/U97GI2UXunw/w606-h884-no/breakout.png)
+
+To order it from www.dirtypcbs.com
+http://dirtypcbs.com/view.php?share=633&accesskey=be87454789cc77b6adc7a9df85ead0ff
