@@ -13,3 +13,4 @@ Discussion on possible software frameworks, algorithms
 ### Solutions
 Ideas on how to combine suggested hardware and software ideally
 [Solutions](https://github.com/openbrainhacking/misc/wiki/Solutions)
+.
