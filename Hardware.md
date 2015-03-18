@@ -44,5 +44,11 @@ amp breakout
 soldering AD7173
 
 ![soldering](https://lh3.googleusercontent.com/-9pVieKFF4MU/VQku56QKeMI/AAAAAAAAPUw/36IzN3rUpRo/w688-h917-no/IMG_20150317_022707.jpg)
+
+soldered
+
 ![soldered](https://lh3.googleusercontent.com/-wyl919qfjBU/VQku5xL6SJI/AAAAAAAAPUw/IFFCVsEsdT0/w688-h917-no/IMG_20150317_031345.jpg)
+
+testing with Arduino
+
 ![testing](https://lh5.googleusercontent.com/-TW0gJJtYjcw/VQku54wtQPI/AAAAAAAAPUw/ytW0S4PDd1E/w1222-h917-no/IMG_20150317_042107.jpg)
