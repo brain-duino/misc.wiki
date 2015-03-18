@@ -25,3 +25,9 @@ breakoutboard design with 24 pins
 
 To order it from www.dirtypcbs.com
 http://dirtypcbs.com/view.php?share=633
+
+**18.03.2015**
+updated v0.2
+
+![board](https://lh6.googleusercontent.com/-ZIYb7NTPz_0/VQkq6hC0mrI/AAAAAAAAPSw/WUIpmXTQEbY/w639-h917-no/adc_breakout.png)
+![schematics](https://lh4.googleusercontent.com/-fCUl5uyKuLc/VQkq6jicoyI/AAAAAAAAPSo/R2ev7zNsmCI/w1518-h710-no/schematics.png)
