@@ -1,6 +1,6 @@
 **05.05.2014**
 The AD7173 needs a similar small breakoutboard:
-![smallbreakoutboard](https://lh3.googleusercontent.com/-OxBaq5qtVwo/U2uqFnokCuI/AAAAAAAAHQI/dGNw9BaHRio/w980-h735-no/IMG_20140507_232431.jpg)
+![smallbreakoutboard](https://lh6.googleusercontent.com/-SwfEMeFwprY/VdpKbLFVMbI/AAAAAAAAAOc/ihdka7Fsazc/w1103-h827-no/IMG_20140418_213206.jpg)
 
 **10.05.2014**
 breakoutboard design with 24 pins
@@ -21,7 +21,7 @@ breakoutboard design with 24 pins
 
 ***
 
-![breakout](https://lh4.googleusercontent.com/-NihPE8mjAio/U3rgbXWBJeI/AAAAAAAAHf0/U97GI2UXunw/w606-h884-no/breakout.png)
+![breakout](https://lh4.googleusercontent.com/-LFeD0jse16Q/VdpKdZNHyHI/AAAAAAAAAPI/CYyHIBHTGqM/w1103-h827-no/IMG_20140703_151758.jpg)
 
 To order it from www.dirtypcbs.com
 http://dirtypcbs.com/view.php?share=633
@@ -29,26 +29,26 @@ http://dirtypcbs.com/view.php?share=633
 **29.12.2014**
 visit to CCC
 
-![setup](https://lh4.googleusercontent.com/-k0vfGkiqAjc/VKWJrgaRoEI/AAAAAAAAKSk/ViymrOsF8sg/w1222-h917-no/IMG_20141228_000951.jpg)
+![setup](https://lh5.googleusercontent.com/Ojc2Qpg1ld5mCe2za7BYwdtI41Hhc1Xvx5XCAOoSw271B-hQPfwcD53P4jhaH2sJLJpD=w1103-h827-no)
 
 **18.03.2015**
 updated v0.2
 
-![board](https://lh6.googleusercontent.com/-ZIYb7NTPz_0/VQkq6hC0mrI/AAAAAAAAPSw/WUIpmXTQEbY/w639-h917-no/adc_breakout.png)
-![schematics](https://lh4.googleusercontent.com/-fCUl5uyKuLc/VQkq6jicoyI/AAAAAAAAPSo/R2ev7zNsmCI/w1518-h710-no/schematics.png)
+![board](https://lh5.googleusercontent.com/-S4ibOZAVwcU/VdpKhHRz3PI/AAAAAAAAAP4/5BnjLOrkUcc/w567-h825-no/board.png)
+![schematics](https://lh6.googleusercontent.com/-lcbZQ95nzzQ/VdpKpH4ZOtI/AAAAAAAAASs/J6SPNRyeIv4/w1437-h609-no/schematics%25281%2529.png)
 
 amp breakout
 
-![amp](https://lh5.googleusercontent.com/-S-Qgq0WSpdk/VQkq6rTqX8I/AAAAAAAAPSs/qiEE2JgGN2Q/w857-h847-no/soic%2Bmsop_breakout_board.png)
+![amp](https://lh3.googleusercontent.com/KgfjwHdz5ir5bIiYByh1WqUkB0giE2zBwJjtnVQEb5Nh0ZwVE6Q03nZYE4gSd1_0IgPO=w836-h827-no)
 
 soldering AD7173
 
-![soldering](https://lh3.googleusercontent.com/-9pVieKFF4MU/VQku56QKeMI/AAAAAAAAPUw/36IzN3rUpRo/w688-h917-no/IMG_20150317_022707.jpg)
+![soldering](https://lh4.googleusercontent.com/9Vmtn3o0FH-sBEnr3XhkdN6oOtMBYIaaF_WcJeKLYUA3k4xpdfRmpqQuekaEGwLeZEzQ=w620-h827-no)
 
 soldered
 
-![soldered](https://lh3.googleusercontent.com/-wyl919qfjBU/VQku5xL6SJI/AAAAAAAAPUw/IFFCVsEsdT0/w688-h917-no/IMG_20150317_031345.jpg)
+![soldered](https://lh3.googleusercontent.com/-6UzPp1U1Dyk/VdpKfUQs1GI/AAAAAAAAAPc/9VRHAxgj6CA/w620-h827-no/IMG_20150317_031345.jpg)
 
 testing with Arduino
 
-![testing](https://lh5.googleusercontent.com/-TW0gJJtYjcw/VQku54wtQPI/AAAAAAAAPUw/ytW0S4PDd1E/w1222-h917-no/IMG_20150317_042107.jpg)
+![testing](https://lh6.googleusercontent.com/-EBkwV9Hg4xM/VdpKfi7iWLI/AAAAAAAAAPw/SnqmZzfTh0o/w1103-h827-no/IMG_20150317_042107.jpg)
